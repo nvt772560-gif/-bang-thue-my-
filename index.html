@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Bảng thuế Mỹ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* một cột: tiêu đề, bộ lọc, bảng, nguồn */
+:root{--bg:#f5f7fa;--fg:#14233b;--mut:#55647a;--line:#d5dce6;--acc:#1d4f91;--hi:#fff1c2}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1724;--fg:#e6ecf5;--mut:#9dabc0;--line:#2a374b;--acc:#8ab8f5;--hi:#3d3410;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1724;--fg:#e6ecf5;--mut:#9dabc0;--line:#2a374b;--acc:#8ab8f5;--hi:#3d3410;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px}
+main{max-width:900px;margin:auto}h1{margin:0 0 4px;font-size:1.7rem}p,.s{color:var(--mut)}a{color:var(--acc)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}input{flex:1;min-width:180px}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:600px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}thead th{color:var(--mut);font-size:.85rem}.num{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--acc)}.vn{background:var(--hi)}
+@media(max-width:640px){table{min-width:0}thead{display:none}tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line)}tr[hidden]{display:none}th,td{border:0;padding:6px 8px;min-width:0}td:nth-child(3),td:nth-child(4){grid-column:1/-1;padding-top:0}td:empty{display:none}td:nth-child(4)::before{content:'Đề xuất mới: ';color:var(--mut)}}
+</style>
+<main>
+<h1>Thuế Mỹ áp lên các nước</h1>
+<p>Số liệu tra ngày <strong>27/11/2026</strong>. Trang này <strong>không tự cập nhật</strong>.</p>
+<p>Bảng gồm 60 nền kinh tế chịu thuế phụ thu theo Mục 301 (lao động cưỡng bức), hiệu lực từ 24/7/2026. Mức này thường <strong>cộng thêm</strong> vào thuế nhập khẩu thông thường, có một số hàng được miễn. Chưa tính thuế theo ngành như thép, nhôm, ô tô.</p>
+<p>Cột "Đề xuất mới" công bố ngày 25/11/2026, <strong>chưa có hiệu lực</strong>. Cách tính của cột này khác cột hiện hành, không cộng hai cột với nhau.</p>
+<div class=bar><input id=q type=search placeholder="Tìm tên nước…" aria-label="Tìm tên nước"><select id=s aria-label="Sắp xếp"><option value=n>Xếp theo tên (Việt Nam đầu)</option><option value=h>Thuế cao trước</option><option value=l>Thuế thấp trước</option></select></div>
+<div class=w><table><thead><tr><th>Nước / khu vực</th><th>Đang áp dụng</th><th>Ghi chú</th><th>Đề xuất mới</th></tr></thead><tbody id=b>
+<tr data-r="12.5" data-n="Việt Nam" class=vn><th scope=row>Việt Nam</th><td class=num><b>12,5%</b></td><td></td><td>Tối đa 35% (20% nếu đạt thỏa thuận)</td></tr>
+<tr data-r="12.5" data-n="Ai Cập"><th scope=row>Ai Cập</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Algeria"><th scope=row>Algeria</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Angola"><th scope=row>Angola</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Anh"><th scope=row>Anh</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Argentina"><th scope=row>Argentina</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Bahamas"><th scope=row>Bahamas</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Bahrain"><th scope=row>Bahrain</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Bangladesh"><th scope=row>Bangladesh</th><td class=num><b>10%</b></td><td></td><td>Tối đa 18%</td></tr>
+<tr data-r="12.5" data-n="Brazil"><th scope=row>Brazil</th><td class=num><b>12,5%</b></td><td>Thêm 25% với nhiều mặt hàng, tổng phụ thu tới 37,5%</td><td></td></tr>
+<tr data-r="10" data-n="Campuchia"><th scope=row>Campuchia</th><td class=num><b>10%</b></td><td></td><td>Tối đa 18%</td></tr>
+<tr data-r="10" data-n="Canada"><th scope=row>Canada</th><td class=num><b>10%</b></td><td>Hàng đạt chuẩn USMCA được miễn 10%; một số mặt hàng chịu thêm 50%</td><td></td></tr>
+<tr data-r="12.5" data-n="Chile"><th scope=row>Chile</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Colombia"><th scope=row>Colombia</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Costa Rica"><th scope=row>Costa Rica</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Cộng hòa Dominica"><th scope=row>Cộng hòa Dominica</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Ecuador"><th scope=row>Ecuador</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="El Salvador"><th scope=row>El Salvador</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Guatemala"><th scope=row>Guatemala</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Guyana"><th scope=row>Guyana</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Honduras"><th scope=row>Honduras</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Hàn Quốc"><th scope=row>Hàn Quốc</th><td class=num><b>trần 12,5%</b></td><td>Mức trần gồm cả thuế thông thường (MFN)</td><td>Tối đa 15%</td></tr>
+<tr data-r="12.5" data-n="Hồng Kông"><th scope=row>Hồng Kông</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Indonesia"><th scope=row>Indonesia</th><td class=num><b>10%</b></td><td></td><td>Tối đa 18%</td></tr>
+<tr data-r="12.5" data-n="Iraq"><th scope=row>Iraq</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Israel"><th scope=row>Israel</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Jordan"><th scope=row>Jordan</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Kazakhstan"><th scope=row>Kazakhstan</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Kuwait"><th scope=row>Kuwait</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Libya"><th scope=row>Libya</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Liên minh châu Âu (EU)"><th scope=row>Liên minh châu Âu (EU)</th><td class=num><b>trần 10%</b></td><td>Mức trần gồm cả thuế thông thường (MFN)</td><td>15%</td></tr>
+<tr data-r="10" data-n="Malaysia"><th scope=row>Malaysia</th><td class=num><b>10%</b></td><td></td><td>Tối đa 18%</td></tr>
+<tr data-r="12.5" data-n="Maroc"><th scope=row>Maroc</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Mexico"><th scope=row>Mexico</th><td class=num><b>10%</b></td><td>Hàng đạt chuẩn USMCA được miễn 10%</td><td></td></tr>
+<tr data-r="12.5" data-n="Na Uy"><th scope=row>Na Uy</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Nam Phi"><th scope=row>Nam Phi</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="New Zealand"><th scope=row>New Zealand</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Nga"><th scope=row>Nga</th><td class=num><b>12,5%</b></td><td>Còn chịu biểu thuế riêng (cột 2), cao hơn thông thường</td><td></td></tr>
+<tr data-r="12.5" data-n="Nhật Bản"><th scope=row>Nhật Bản</th><td class=num><b>trần 12,5%</b></td><td>Mức trần gồm cả thuế thông thường (MFN)</td><td>Tối đa 15%</td></tr>
+<tr data-r="12.5" data-n="Nicaragua"><th scope=row>Nicaragua</th><td class=num><b>12,5%</b></td><td>Hàng ngoài CAFTA-DR: thêm 10% từ 2027</td><td></td></tr>
+<tr data-r="12.5" data-n="Nigeria"><th scope=row>Nigeria</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Oman"><th scope=row>Oman</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Pakistan"><th scope=row>Pakistan</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Peru"><th scope=row>Peru</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Philippines"><th scope=row>Philippines</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Qatar"><th scope=row>Qatar</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Singapore"><th scope=row>Singapore</th><td class=num><b>12,5%</b></td><td></td><td>Tối đa 20% (10% nếu đạt thỏa thuận)</td></tr>
+<tr data-r="10" data-n="Sri Lanka"><th scope=row>Sri Lanka</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Thái Lan"><th scope=row>Thái Lan</th><td class=num><b>12,5%</b></td><td></td><td>Tối đa 18%</td></tr>
+<tr data-r="12.5" data-n="Thổ Nhĩ Kỳ"><th scope=row>Thổ Nhĩ Kỳ</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Thụy Sĩ"><th scope=row>Thụy Sĩ</th><td class=num><b>trần 12,5%</b></td><td>Mức trần gồm cả thuế thông thường (MFN)</td><td>Tối đa 15%</td></tr>
+<tr data-r="10" data-n="Trinidad và Tobago"><th scope=row>Trinidad và Tobago</th><td class=num><b>10%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Trung Quốc"><th scope=row>Trung Quốc</th><td class=num><b>12,5%</b></td><td>Thêm 7,5% hoặc 25% với hàng trong danh mục cũ; một số tới 100%</td><td>Tối đa 20%</td></tr>
+<tr data-r="12.5" data-n="UAE"><th scope=row>UAE</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Uruguay"><th scope=row>Uruguay</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Venezuela"><th scope=row>Venezuela</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="12.5" data-n="Úc"><th scope=row>Úc</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Đài Loan"><th scope=row>Đài Loan</th><td class=num><b>trần 10%</b></td><td>Mức trần gồm cả thuế thông thường (MFN)</td><td>Tối đa 15%</td></tr>
+<tr data-r="12.5" data-n="Ả Rập Xê Út"><th scope=row>Ả Rập Xê Út</th><td class=num><b>12,5%</b></td><td></td><td></td></tr>
+<tr data-r="10" data-n="Ấn Độ"><th scope=row>Ấn Độ</th><td class=num><b>10%</b></td><td></td><td>Tối đa 25% (17% nếu đạt thỏa thuận)</td></tr>
+</tbody></table></div>
+<p id=e hidden>Không thấy trong danh sách 60 nền kinh tế. Hãy thử tên khác.</p>
+<h2 style="font-size:1.1rem">Nguồn</h2><ul><li><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations">USTR: quyết định áp thuế Mục 301 (24/7/2026)</a></li><li><a href="https://taxnews.ey.com/news/2026-1607-ustr-finalizes-section-301-forced-labor-tariffs-on-60-economies-additional-tariffs-of-10-percent-or-125-percent-take-effect-24-july-2026">EY: danh sách 60 nền kinh tế</a></li><li><a href="https://www.platton.ai/insights/import/us-tariffs-by-country/">Platton: mức thuế theo nước (9/11/2026)</a></li><li><a href="https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/">Baker McKenzie: đề xuất ngày 25/11/2026</a></li></ul>
+</main>
+<script>
+const b=document.getElementById('b'),all=[...b.rows],q=document.getElementById('q'),s=document.getElementById('s');
+const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase();
+function draw(){const k=norm(q.value.trim());let l=[...all];if(s.value!='n')l.sort((a,c)=>(s.value=='h'?-1:1)*(a.dataset.r-c.dataset.r));let n=0;l.forEach(r=>{r.hidden=!norm(r.dataset.n).includes(k);if(!r.hidden)n++;b.append(r)});document.getElementById('e').hidden=n>0}
+q.oninput=s.onchange=draw;
+</script>
